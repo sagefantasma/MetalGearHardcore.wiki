@@ -1,5 +1,6 @@
 # METAL GEAR SOLID 2: Hardcore
 <img src="https://github.com/sagefantasma/MetalGearHardcore/blob/master/Launcher/mgs2hardcore_bg.png" align="inline" height="300" width="600" >
+
 [Download the custom launcher here](https://github.com/sagefantasma/MetalGearHardcore/blob/master/mgs2_releases/setup.exe)
 
 ## Gameplay options
