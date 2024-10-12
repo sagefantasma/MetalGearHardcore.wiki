@@ -1,5 +1,6 @@
 # METAL GEAR SOLID 2: Hardcore
 <img src="https://github.com/sagefantasma/MetalGearHardcore/blob/master/Launcher/mgs2hardcore_bg.png" align="inline" height="300" width="600" >
+[Download the custom launcher here](https://github.com/sagefantasma/MetalGearHardcore/blob/master/mgs2_releases/setup.exe)
 
 ## Gameplay options
 The following options can be toggled on or off every time you launch MGS2: Hardcore. They will apply across all saves and all difficulties. Just pick your gameplay modifiers, press "Launch MGS2", and you're off to the races on a fresh (and probably punishing) MGS2 experience!
